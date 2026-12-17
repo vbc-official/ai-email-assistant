@@ -1,0 +1,18 @@
+{
+  "name": "ai-email-assistant",
+  "displayName": "AI Email Assistant - Draft, reply, summarize, and polish professional emails across tones | Soạn thảo, phản hồi, tóm tắt và chuẩn hóa email chuyên nghiệp",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-email-assistant",
+  "homepage": "https://github.com/vbc-official/ai-email-assistant",
+  "description": "Draft, reply, summarize, and polish professional emails across tones. Soạn thảo, phản hồi, tóm tắt và chuẩn hóa email chuyên nghiệp. Target: Professionals, Teams / Nhân viên văn phòng, Doanh nghiệp.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Soạn email mới / Draft from scratch: Cold outreach, stakeholder updates, project proposals, apology/escalation notices, or formal requests",
+    "Phản hồi chuỗi email / Thread reply & summary: Long email threads needing a 3-bullet TL;DR, extracted action items, and a concise reply",
+    "Chuẩn hóa giọng văn / Tone calibration: Rewriting rough drafts into Executive, Warm, Assertive, or Diplomatic registers"
+  ]
+}
