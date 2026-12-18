@@ -1,17 +1,7 @@
 ---
 name: ai-email-assistant
-description: >
-  Draft, reply, summarize, and polish professional emails across tones.
-  Soạn thảo, phản hồi, tóm tắt và chuẩn hóa email chuyên nghiệp theo ngữ cảnh.
-metadata:
-  title: "AI Email Assistant"
-  group: "Global Bilingual"
-  target_users: "Professionals, Teams / Nhân viên văn phòng, Doanh nghiệp"
-  menu_categories:
-    - "Popular"
-    - "Business"
-    - "Writing"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Email Assistant: >
 ---
 
 # AI Email Assistant

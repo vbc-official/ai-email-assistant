@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-email-assistant",
-  "homepage": "https://github.com/vbc-official/ai-email-assistant",
+  "homepage": "https://github.com/vbc-official",
   "description": "Draft, reply, summarize, and polish professional emails across tones. Soạn thảo, phản hồi, tóm tắt và chuẩn hóa email chuyên nghiệp. Target: Professionals, Teams / Nhân viên văn phòng, Doanh nghiệp.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
