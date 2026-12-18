@@ -57,6 +57,14 @@ Copy `skills/ai-email-assistant/` into `~/.gemini/config/skills/`, `~/.claude/sk
 - *"Phản hồi chuỗi email / Thread reply & summary: Long email threads needing a 3-bullet TL;DR, extracted action items, and a concise reply"*
 - *"Chuẩn hóa giọng văn / Tone calibration: Rewriting rough drafts into Executive, Warm, Assertive, or Diplomatic registers"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Draft, reply, summarize, and polish professional emails across tones
+- **Target Audience:** Professionals, Teams
+- **Operating Manual:** See [skills/ai-email-assistant/SKILL.md](./skills/ai-email-assistant/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-email-assistant to draft, reply, summarize, and polish professional emails across tones."*
+
 ---
 
 ## License / Giấy phép

@@ -1,7 +1,7 @@
 ---
 name: ai-email-assistant
 description: >-
-  Use when applying AI Email Assistant: >
+  Use when you need to draft, reply, summarize, and polish professional emails across tones | Kích hoạt khi cần soạn thảo, phản hồi, tóm tắt và chuẩn hóa email chuyên nghiệp.
 ---
 
 # AI Email Assistant
